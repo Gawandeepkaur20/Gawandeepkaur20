@@ -8,6 +8,10 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=800&color=00FF7F&center=true&vCenter=true&width=900&lines=AI+Engineer;Full+Stack+Developer;Computer+Vision+Enthusiast;Building+Intelligent+Applications;Always+Learning+Something+New..." alt="Typing role banner" />
 
+
+
+
+
 </div>
 
 ---
@@ -110,7 +114,10 @@ Let's build something amazing together! 🚀
 > **"The best projects aren't built to impress people—they're built to solve problems."**
 
 ---
-
+<div align="center">
+<br>
+<img src="https://komarev.com/ghpvc/?username=Gawandeepkaur20&style=for-the-badge&color=00FF7F&label=PROFILE+VIEWS" alt="Profile Views" />
+</div>
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=00FF7F&height=120&section=footer" alt="Footer wave" />
 </div>
